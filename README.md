@@ -35,7 +35,7 @@ docker network create backend
 
 ## GIThub
 Download de zip van de repository van mijn GITHUB.
-https://github.com/wvdb9241/Bartosz-stack/
+https://github.com/wvdb9241/docker-workshop/
 
 ## Portainer
 Portainer is een web-based GUI die er voor zorgt dat je overzichtelijk Docker containers, images, netwerken, en volumes kan bekijken en bewerken, zonder daarvoor naar de commandline te hoeven.

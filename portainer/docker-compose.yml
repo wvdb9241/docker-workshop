@@ -1,0 +1,22 @@
+services:
+  portainer:
+    container_name: portainer
+    image: portainer/portainer-ce:latest # Use portainer-be if you have a Business Edition license key
+    restart: unless-stopped
+    ports:
+      - 9100:9000
+    environment:
+      - TZ=${TZ}
+    volumes:
+      - portainer_data:/data
+      - /var/run/docker.sock:/var/run/docker.sock:ro
+    networks:
+      - frontend
+      - backend
+    labels:
+      - "com.centurylinklabs.watchtower.enable=true"
+    security_opt:
+      - no-new-privileges:true
+
+volumes:
+  portainer_data:

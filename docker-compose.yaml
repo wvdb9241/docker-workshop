@@ -1,0 +1,21 @@
+# Usage
+#   Start:          docker compose up
+#   Stop:           docker compose down
+#   Destroy:        docker compose down -v
+
+include:
+  # SECURITY
+   - adguard/docker-compose.yml # DNS server
+   - nginx-proxy/docker-compose.yml # Reverse Proxy
+  # MAINTENANCE
+   - portainer/docker-compose.yml # Container management
+  # UTILITY
+   - vaultwarden/docker-compose.yml # wachtwoord manager
+
+networks:
+  # If no other networks are defined on the service, it will be in "default" network by default
+  frontend:
+    external: true
+  backend:
+    external: true
+  
